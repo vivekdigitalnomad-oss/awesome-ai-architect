@@ -31,6 +31,10 @@
 - [Genetic Memory](ai-architecture-topics/genetic-memory.md) - Vector memory, knowledge graphs, and retention
 - [On-Device vs VM](ai-architecture-topics/on-device-vs-vm.md) - Latency, privacy, and hardware trade-offs
 
+- [Self-Improving AI Agents](ai-architecture-topics/self-improving-ai-agents.md) - Grounded feedback loops, Reflexion, DSPy, and production guardrails
+
+
+
 ### 💻 AI for Software Engineering Skills
 
 - [MySpec](https://myspec.dev) — Spec-driven development platform compiling guided developer discovery interviews into deterministic 4-file specification bundles (`constitution.md`, `requirements.md`, `solution.md`, `tasks.md`) with MCP server integration.
